@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Detail</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        body {
+            background-color: #333333;
+            color: white;
+            font-family: sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .book-cover {
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+            border-radius: 4px;
+            max-width: 100%;
+            height: auto;
+            max-height: 450px;
+        }
+
+        .desc-text {
+            color: #d1d1d1; /* Warna teks deskripsi sedikit diredupkan agar enak dibaca */
+            line-height: 1.8;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container py-5">
+    <div class="row justify-content-center align-items-center">
+        
+        <div class="col-12 col-md-4 text-center text-md-end mb-4 mb-md-0 pe-md-4">
+            <img src="https://m.media-amazon.com/images/I/81Lb75rUhLL._AC_UF1000,1000_QL80_.jpg" 
+                 alt="The Psychology of Money" 
+                 class="book-cover">
+        </div>
+
+        <div class="col-12 col-md-7 ps-md-4">
+            <h4 class="fw-normal mb-2">Book Name : The Psychology of Money</h4>
+            <h5 class="fw-light mb-4">Author : Morgan Housel</h5>
+            
+            <p class="fw-light desc-text">
+                desc: Pelajaran abadi mengenai kekayaan, ketamakan, dan kebahagiaan. 
+                Buku ini membagikan 19 cerita pendek yang mengeksplorasi cara-cara aneh orang 
+                berpikir tentang uang dan mengajarkan Anda cara memahami salah satu topik 
+                paling penting dalam hidup dengan lebih baik.
+            </p>
+
+            <div class="mt-5 text-end">
+                <a href="/booklist" class="text-decoration-none" style="color: #00d2ff;">
+                    click here for full list &rarr;
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-12 text-center text-muted fs-4">
+            ...
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
