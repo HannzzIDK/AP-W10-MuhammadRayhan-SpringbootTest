@@ -1,5 +1,5 @@
 /* style.css */
- body {
+body {
             background-color: #333333; /* Warna background gelap sesuai wireframe */
             color: white;
             font-family: sans-serif;
@@ -82,5 +82,35 @@
             background-color: rgba(255, 255, 255, 1);
         }
 
-        
+         .book-link {
+            color: white;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: color 0.2s ease;
+        }
+
+        /* Memberikan efek warna cyan/biru saat kursor diarahkan ke buku */
+        .book-link:hover {
+            color: #00d2ff;
+        }
+
+        .list-container {
+            display: inline-block;
+            text-align: left;
+        }
+
+        .book-cover {
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+            border-radius: 4px;
+            max-width: 100%;
+            height: auto;
+            max-height: 450px;
+        }
+
+        .desc-text {
+            color: #d1d1d1; /* Warna teks deskripsi sedikit diredupkan agar enak dibaca */
+            line-height: 1.8;
+            margin-top: 30px;
+        }
+
 

@@ -21,9 +21,4 @@ public class controllerMain {
     public String booklist() {
         return "booklist";
     }
-
-    @GetMapping("/hello")
-    public String Hello() {
-        return "<h1>Hello World</h1>";
-    }
 }
